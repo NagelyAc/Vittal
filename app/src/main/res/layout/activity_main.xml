@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/vittal_background_gray"
+    android:padding="24dp"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:layout_marginBottom="16dp">
+
+        <ImageView
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_myplaces" 
+            app:tint="@color/vittal_blue" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vittal"
+            android:textColor="@color/vittal_text_dark_blue"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bienvenido, Cuidador"
+        android:textColor="@color/vittal_text_gray"
+        android:textSize="18sp"
+        android:layout_marginBottom="32dp" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnSignos"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/button_primary_blue"
+        android:text="Ver Signos Vitales"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:drawableLeft="@android:drawable/ic_menu_search" 
+        android:drawableTint="@color/white"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:gravity="center_vertical|start"
+        android:layout_marginBottom="16dp"
+        android:textAllCaps="false"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnMapa"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/button_primary_blue"
+        android:text="Ver Ubicación"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:drawableLeft="@android:drawable/ic_dialog_map"
+        android:drawableTint="@color/white"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:gravity="center_vertical|start"
+        android:layout_marginBottom="16dp"
+        android:textAllCaps="false"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnEmergencia"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/button_alert_red"
+        android:text="Alerta de Emergencia"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:drawableLeft="@android:drawable/ic_dialog_alert"
+        android:drawableTint="@color/white"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:gravity="center_vertical|start"
+        android:layout_marginBottom="32dp"
+        android:textAllCaps="false"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnBluetooth"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/button_secondary_outline"
+        android:text="Conectar Pulsera"
+        android:textColor="@color/vittal_blue"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:drawableLeft="@android:drawable/stat_sys_data_bluetooth"
+        android:drawableTint="@color/vittal_blue"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:gravity="center_vertical|start"
+        android:layout_marginBottom="16dp"
+        android:textAllCaps="false"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnConfigWifi"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/button_secondary_outline"
+        android:text="Configurar Wi-Fi"
+        android:textColor="@color/vittal_blue"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:drawableLeft="@android:drawable/ic_dialog_info"
+        android:drawableTint="@color/vittal_blue"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:gravity="center_vertical|start"
+        android:layout_marginBottom="16dp"
+        android:textAllCaps="false"/>
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnAnimatedVisibility"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="@drawable/button_secondary_outline"
+        android:text="AnimatedVisibility"
+        android:textColor="@color/vittal_blue"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:drawableLeft="@android:drawable/ic_menu_view"
+        android:drawableTint="@color/vittal_blue"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:gravity="center_vertical|start"
+        android:textAllCaps="false"/>
+
+</LinearLayout>
